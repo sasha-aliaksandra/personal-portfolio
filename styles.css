@@ -1,0 +1,145 @@
+:root {
+    --ivory: #F8F5F0;
+    --burgundy: #562B38;
+    --gold: #B49A72;
+    --charcoal: #292929;
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--ivory);
+    color: var(--charcoal);
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--burgundy);
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+nav {
+    background-color: var(--burgundy);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+header {
+    background-color: var(--white);
+    border-bottom: 2px solid var(--gold);
+}
+
+.custom-btn {
+    background-color: var(--burgundy);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    background-color: var(--charcoal);
+    color: white;
+}
+
+article img {
+    border-radius: 8px;
+    margin-bottom: 20px;
+    max-width: 90%;
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.social-icons a {
+    color: #F8F5F0;
+    font-size: 32px;
+    text-decoration: none;
+    margin: 0;
+    line-height: 1;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #E5CBA5;
+    transform: translateY(-4px);
+}
+
+footer {
+    background-color: var(--burgundy);
+    color: white;
+}
+
+footer h2,
+footer a {
+    color: white;
+}
+
+footer a {
+    margin: 12px;
+    text-decoration: none;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.figma-icon {
+    transform: scale(1.15);
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.figma-icon:hover {
+    transform: scale(1.20) translateY(-5px);
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.3));
+}
+
+
+
+@media (max-width: 768px) {
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    nav {
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    article img {
+        width: 100%;
+    }
+}
